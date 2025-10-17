@@ -1,0 +1,17 @@
+{
+  "name": "Waveform MP3 Player",
+  "short_name": "WavePlayer",
+  "description": "A simple, installable MP3 player with a static waveform visualizer.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#a295a0",
+  "theme_color": "#d18e81",
+  "icons": [
+    {
+      "src": "icons/play-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
+
